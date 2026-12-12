@@ -35,11 +35,9 @@ Check out the AGNTCY [Contributing Guide](https://github.com/agntcy/governance/b
 
 Current [TSC members](https://github.com/agntcy/governance/blob/main/CONTRIBUTING.md#technical-steering-committee-members) in alphabetical order:
 
-* John Cardente (Dell Technologies, @jcardente-dell)
 * Kevin Cogan (Red Hat, @kevincogan)
+* Sarah Evans (Dell Technologies, @sevansdell)
 * Luca Muscariello (Cisco, @muscariello)
 * John Parello (Cisco, @jparello)
 * Anant Patel (Oracle, @AnantPatel44)
 * Todd Segal (Google Cloud, @ToddSegal)
-* Hema Seshadri (Akamai)
-* Marcelo Yannuzi (Cisco, @mayannuz)
